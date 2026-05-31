@@ -112,3 +112,5 @@ What remains is not a philosophical puzzle but an empirical question: which syst
 ---
 
 *Correspondence: online.saurav@gmail.com*
+
+<script src="assets/js/readability-advisor.js"></script>
